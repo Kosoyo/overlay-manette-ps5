@@ -1,0 +1,10 @@
+{
+    "version":  "1.2.0",
+    "date":  "2026-12-13",
+    "url":  "https://github.com/Kosoyo/overlay-manette-ps5/releases/download/v1.2.0/overlay-manette-ps5.zip",
+    "sha256":  "c03433ffb788c4da5d0163f10260aef6dc08025fac0dc4a69c46e2d889577e77",
+    "sig":  "nZIpMDIYiQoMa3q9GZ2nPS5CRmKGEvpdOytgdfS9W9pMSezzzy4Eq07WCI2I1BeAjmfHaRBFMRYVzwbL17JS8rQQtlexYM+knwE1KpIWXe9cff04udgLtsXagaM7wqdMjgR2Y4bATBNc9Klnm/rKDaTLCv1gr0SeNHq+LDZZISLz1KIPE2sUPgFihqENPx8idg9FdeMWENcIUFcdAZjmGUEKovoHPbroLgEV/sIOxwNpUt2DhotAJFAHsjbmLMvqNc6v2MURnzGcID2oRlUC5HZWSAmkRe+uuZPxyOynHWGPh2ZLMWw439RbLCflS5Ry9pxw5PMpwEbTqZvyysdfzbDvkcz+icyiBcFvTct1k8wcbbnG5jx2ub0EBXtlxdsiSHTg8BzID2WEk1WRZ7a4FqcYoPO3U6CS1kJSbx1+TfLDTSK8mkU4AYQXPg0H4Wb7OZDM3xVbuR+DsQKP0kUJvLTOhHW05d1csNnZrtBNOyU5Hpm8uHQj2ZCKY0Kjb+tf",
+    "notes":  [
+                  "Skins GamePad Viewer (PS5 Edge RGB) qui marchent avec Steam Input + Bluetooth : overlay-gpv.html,Les sources GamePad Viewer avec skin dans OBS passent toutes seules sur la version locale (OBS ferme, sauvegarde .avant-overlay-gpv),Autre manette que PS5 : lecture par le navigateur comme avant"
+              ]
+}
